@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#673b52"/>
+  <!-- two people writing in one document: two carets, each with its name flag -->
+  <path d="M18 14h13v9h-7v28h-6z" fill="#f6f3ee"/>
+  <path d="M46 50H33v-9h7V13h6z" fill="#f472b6"/>
+</svg>
